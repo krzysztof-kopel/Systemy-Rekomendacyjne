@@ -11,6 +11,7 @@ dependencies = [
     "numpy>=2.5.4",
     "pandas>=3.1.0",
     "pandas-stubs~=3.1.0",
+    "pykeen>=1.11.1",
     "scikit-learn>=1.9.1",
     "scipy-stubs~=1.18.1",
     "sentence-transformers>=6.2.0",
